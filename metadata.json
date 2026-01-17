@@ -1,0 +1,9 @@
+{
+  "name": "Copy of 1 Copy4-2 of Biro Tuzla Smart App",
+  "description": "A smart mobile application for the Employment Bureau in Tuzla featuring Job Tracking, AI CV Builder, Interview Prep, and Live Voice Coaching.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
